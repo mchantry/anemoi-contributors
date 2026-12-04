@@ -94,17 +94,17 @@
         }
       },
       "latency": {
-        "ECMWF": {
-          "merged_prs": 18,
-          "median_hours_to_merge": 17.4,
-          "median_hours_to_first_review": 2.9,
-          "reviewed_prs": 17
-        },
         "Bots": {
           "merged_prs": 12,
           "median_hours_to_merge": 30.5,
           "median_hours_to_first_review": 30.5,
           "reviewed_prs": 10
+        },
+        "ECMWF": {
+          "merged_prs": 18,
+          "median_hours_to_merge": 17.4,
+          "median_hours_to_first_review": 2.9,
+          "reviewed_prs": 17
         },
         "UKMO": {
           "merged_prs": 1,
@@ -148,8 +148,8 @@
         "DMI": 6,
         "CodeAgents": 3,
         "RMI": 18,
-        "Turing": 3,
         "NOAA": 5,
+        "Turing": 3,
         "Predictia": 1,
         "GeoSphere": 1,
         "UKMO": 1
@@ -174,10 +174,10 @@
           "Bots": 31,
           "MeteoSwiss": 6,
           "RMI": 3,
-          "MeteoFrance": 2,
           "METNorway": 3,
-          "Turing": 1,
+          "MeteoFrance": 2,
           "NOAA": 2,
+          "Turing": 1,
           "DMI": 1,
           "Predictia": 1,
           "UKMO": 1,
@@ -203,8 +203,8 @@
         },
         "refactor": {
           "ECMWF": 10,
-          "Bots": 6,
           "DWD": 1,
+          "Bots": 6,
           "RMI": 3
         },
         "docs": {
@@ -235,8 +235,8 @@
         "NVIDIA": 1,
         "MeteoSwiss": 3,
         "DMI": 1,
-        "RMI": 2,
         "CodeAgents": 1,
+        "RMI": 2,
         "NOAA": 1,
         "Turing": 2,
         "Predictia": 1,
@@ -326,17 +326,17 @@
           "changed_files": 491,
           "median_additions": 169.5
         },
-        "Turing": {
-          "additions": 799,
-          "deletions": 200,
-          "changed_files": 22,
-          "median_additions": 10
-        },
         "NOAA": {
           "additions": 810,
           "deletions": 189,
           "changed_files": 25,
           "median_additions": 8
+        },
+        "Turing": {
+          "additions": 799,
+          "deletions": 200,
+          "changed_files": 22,
+          "median_additions": 10
         },
         "Predictia": {
           "additions": 1412,
@@ -458,17 +458,11 @@
         }
       },
       "latency": {
-        "DWD": {
-          "merged_prs": 3,
-          "median_hours_to_merge": 221.8,
-          "median_hours_to_first_review": 17.6,
-          "reviewed_prs": 3
-        },
-        "MeteoSwiss": {
-          "merged_prs": 13,
-          "median_hours_to_merge": 77.7,
-          "median_hours_to_first_review": 5.0,
-          "reviewed_prs": 13
+        "Bots": {
+          "merged_prs": 26,
+          "median_hours_to_merge": 21.1,
+          "median_hours_to_first_review": 22.0,
+          "reviewed_prs": 25
         },
         "ECMWF": {
           "merged_prs": 180,
@@ -476,17 +470,11 @@
           "median_hours_to_first_review": 13.3,
           "reviewed_prs": 173
         },
-        "GeoSphere": {
-          "merged_prs": 1,
-          "median_hours_to_merge": 674.2,
-          "median_hours_to_first_review": 81.0,
-          "reviewed_prs": 1
-        },
-        "MeteoFrance": {
-          "merged_prs": 6,
-          "median_hours_to_merge": 49.5,
-          "median_hours_to_first_review": 8.0,
-          "reviewed_prs": 6
+        "Turing": {
+          "merged_prs": 2,
+          "median_hours_to_merge": 20.9,
+          "median_hours_to_first_review": 9.2,
+          "reviewed_prs": 2
         },
         "METNorway": {
           "merged_prs": 4,
@@ -494,11 +482,15 @@
           "median_hours_to_first_review": 74.3,
           "reviewed_prs": 4
         },
-        "NOAA": {
-          "merged_prs": 5,
-          "median_hours_to_merge": 89.6,
-          "median_hours_to_first_review": 16.2,
-          "reviewed_prs": 5
+        "GeoSphere": {
+          "merged_prs": 1,
+          "median_hours_to_merge": 674.2,
+          "median_hours_to_first_review": 81.0,
+          "reviewed_prs": 1
+        },
+        "NVIDIA": {
+          "merged_prs": 1,
+          "median_hours_to_merge": 148.3
         },
         "UKMO": {
           "merged_prs": 1,
@@ -512,33 +504,41 @@
           "median_hours_to_first_review": 5.0,
           "reviewed_prs": 5
         },
-        "CodeAgents": {
-          "merged_prs": 2,
-          "median_hours_to_merge": 144.6,
-          "median_hours_to_first_review": 97.7,
-          "reviewed_prs": 2
-        },
-        "Turing": {
-          "merged_prs": 2,
-          "median_hours_to_merge": 20.9,
-          "median_hours_to_first_review": 9.2,
-          "reviewed_prs": 2
-        },
         "RMI": {
           "merged_prs": 10,
           "median_hours_to_merge": 46.3,
           "median_hours_to_first_review": 21.2,
           "reviewed_prs": 9
         },
-        "Bots": {
-          "merged_prs": 26,
-          "median_hours_to_merge": 21.1,
-          "median_hours_to_first_review": 22.0,
-          "reviewed_prs": 25
+        "NOAA": {
+          "merged_prs": 5,
+          "median_hours_to_merge": 89.6,
+          "median_hours_to_first_review": 16.2,
+          "reviewed_prs": 5
         },
-        "NVIDIA": {
-          "merged_prs": 1,
-          "median_hours_to_merge": 148.3
+        "DWD": {
+          "merged_prs": 3,
+          "median_hours_to_merge": 221.8,
+          "median_hours_to_first_review": 17.6,
+          "reviewed_prs": 3
+        },
+        "MeteoSwiss": {
+          "merged_prs": 13,
+          "median_hours_to_merge": 77.7,
+          "median_hours_to_first_review": 5.0,
+          "reviewed_prs": 13
+        },
+        "CodeAgents": {
+          "merged_prs": 2,
+          "median_hours_to_merge": 144.6,
+          "median_hours_to_first_review": 97.7,
+          "reviewed_prs": 2
+        },
+        "MeteoFrance": {
+          "merged_prs": 6,
+          "median_hours_to_merge": 49.5,
+          "median_hours_to_first_review": 8.0,
+          "reviewed_prs": 6
         }
       },
       "attribution": {
@@ -600,20 +600,20 @@
         },
         "feat": {
           "ECMWF": 14,
-          "Bots": 4,
           "UKMO": 2,
-          "DMI": 3,
-          "MeteoSwiss": 5,
+          "Bots": 4,
           "Turing": 2,
           "DWD": 2,
-          "MeteoFrance": 2,
           "METNorway": 3,
+          "MeteoSwiss": 5,
+          "DMI": 3,
+          "MeteoFrance": 2,
           "CodeAgents": 1
         },
         "docs": {
           "MeteoFrance": 1,
-          "Bots": 1,
           "DWD": 2,
+          "Bots": 1,
           "Turing": 1,
           "ECMWF": 1
         },
@@ -622,7 +622,7 @@
         }
       },
       "prs_reviewed": {
-        "Unknown": 1,
+        "Earthmover": 1,
         "ECMWF": 97,
         "MeteoFrance": 5,
         "MeteoSwiss": 4,
@@ -632,8 +632,8 @@
       },
       "contributors": {
         "ECMWF": 14,
-        "Bots": 3,
         "MeteoSwiss": 2,
+        "Bots": 3,
         "DMI": 2,
         "MeteoFrance": 2,
         "DWD": 1,
@@ -646,12 +646,12 @@
       "new_contributors": {
         "ECMWF": 2,
         "UKMO": 3,
-        "MeteoSwiss": 1,
         "DMI": 1,
+        "MeteoSwiss": 1,
         "CodeAgents": 1
       },
       "reviewers": {
-        "Unknown": 1,
+        "Earthmover": 1,
         "ECMWF": 12,
         "MeteoFrance": 2,
         "MeteoSwiss": 1,
@@ -728,7 +728,7 @@
         }
       },
       "review_matrix": {
-        "Unknown": {
+        "Earthmover": {
           "ECMWF": 1
         },
         "ECMWF": {
@@ -763,7 +763,7 @@
         }
       },
       "review_states": {
-        "Unknown": {
+        "Earthmover": {
           "COMMENTED": 1
         },
         "ECMWF": {
@@ -794,17 +794,11 @@
         }
       },
       "latency": {
-        "DWD": {
-          "merged_prs": 2,
-          "median_hours_to_merge": 145.1,
-          "median_hours_to_first_review": 49.6,
-          "reviewed_prs": 2
-        },
-        "MeteoSwiss": {
-          "merged_prs": 4,
-          "median_hours_to_merge": 152.9,
-          "median_hours_to_first_review": 152.0,
-          "reviewed_prs": 4
+        "Bots": {
+          "merged_prs": 21,
+          "median_hours_to_merge": 23.5,
+          "median_hours_to_first_review": 23.5,
+          "reviewed_prs": 21
         },
         "ECMWF": {
           "merged_prs": 53,
@@ -812,11 +806,11 @@
           "median_hours_to_first_review": 8.9,
           "reviewed_prs": 47
         },
-        "MeteoFrance": {
-          "merged_prs": 2,
-          "median_hours_to_merge": 96.6,
-          "median_hours_to_first_review": 87.4,
-          "reviewed_prs": 2
+        "Turing": {
+          "merged_prs": 1,
+          "median_hours_to_merge": 65.5,
+          "median_hours_to_first_review": 65.4,
+          "reviewed_prs": 1
         },
         "METNorway": {
           "merged_prs": 3,
@@ -836,34 +830,40 @@
           "median_hours_to_first_review": 41.3,
           "reviewed_prs": 3
         },
-        "CodeAgents": {
-          "merged_prs": 1,
-          "median_hours_to_merge": 239.6,
-          "median_hours_to_first_review": 169.8,
-          "reviewed_prs": 1
-        },
-        "Turing": {
-          "merged_prs": 1,
-          "median_hours_to_merge": 65.5,
-          "median_hours_to_first_review": 65.4,
-          "reviewed_prs": 1
-        },
         "RMI": {
           "merged_prs": 1,
           "median_hours_to_merge": 24.9,
           "median_hours_to_first_review": 21.7,
           "reviewed_prs": 1
         },
-        "Bots": {
-          "merged_prs": 21,
-          "median_hours_to_merge": 23.5,
-          "median_hours_to_first_review": 23.5,
-          "reviewed_prs": 21
+        "DWD": {
+          "merged_prs": 2,
+          "median_hours_to_merge": 145.1,
+          "median_hours_to_first_review": 49.6,
+          "reviewed_prs": 2
+        },
+        "MeteoSwiss": {
+          "merged_prs": 4,
+          "median_hours_to_merge": 152.9,
+          "median_hours_to_first_review": 152.0,
+          "reviewed_prs": 4
+        },
+        "CodeAgents": {
+          "merged_prs": 1,
+          "median_hours_to_merge": 239.6,
+          "median_hours_to_first_review": 169.8,
+          "reviewed_prs": 1
+        },
+        "MeteoFrance": {
+          "merged_prs": 2,
+          "median_hours_to_merge": 96.6,
+          "median_hours_to_first_review": 87.4,
+          "reviewed_prs": 2
         }
       },
       "attribution": {
         "total_credits": 286,
-        "unknown_credits": 4
+        "unknown_credits": 3
       }
     },
     "anemoi-inference": {
@@ -872,8 +872,9 @@
         "RMI": 2,
         "MeteoSwiss": 7,
         "MeteoFrance": 1,
-        "Unknown": 3,
-        "UKMO": 2
+        "Unknown": 2,
+        "UKMO": 2,
+        "LEGMC": 1
       },
       "pull_requests": {
         "Bots": 30,
@@ -927,8 +928,8 @@
       "contributors": {
         "Bots": 3,
         "ECMWF": 11,
-        "METNorway": 2,
         "MeteoSwiss": 1,
+        "METNorway": 2,
         "RMI": 1,
         "CodeAgents": 1
       },
@@ -1035,23 +1036,11 @@
         }
       },
       "latency": {
-        "CodeAgents": {
-          "merged_prs": 4,
-          "median_hours_to_merge": 104.7,
-          "median_hours_to_first_review": 0.7,
-          "reviewed_prs": 4
-        },
-        "MeteoSwiss": {
-          "merged_prs": 3,
-          "median_hours_to_merge": 23.3,
-          "median_hours_to_first_review": 0.7,
-          "reviewed_prs": 3
-        },
-        "RMI": {
-          "merged_prs": 2,
-          "median_hours_to_merge": 1438.9,
-          "median_hours_to_first_review": 21.4,
-          "reviewed_prs": 2
+        "Bots": {
+          "merged_prs": 22,
+          "median_hours_to_merge": 53.7,
+          "median_hours_to_first_review": 31.6,
+          "reviewed_prs": 20
         },
         "ECMWF": {
           "merged_prs": 54,
@@ -1059,22 +1048,34 @@
           "median_hours_to_first_review": 19.0,
           "reviewed_prs": 52
         },
-        "Bots": {
-          "merged_prs": 22,
-          "median_hours_to_merge": 53.7,
-          "median_hours_to_first_review": 31.6,
-          "reviewed_prs": 20
-        },
         "METNorway": {
           "merged_prs": 3,
           "median_hours_to_merge": 3.5,
           "median_hours_to_first_review": 1.4,
           "reviewed_prs": 3
+        },
+        "MeteoSwiss": {
+          "merged_prs": 3,
+          "median_hours_to_merge": 23.3,
+          "median_hours_to_first_review": 0.7,
+          "reviewed_prs": 3
+        },
+        "CodeAgents": {
+          "merged_prs": 4,
+          "median_hours_to_merge": 104.7,
+          "median_hours_to_first_review": 0.7,
+          "reviewed_prs": 4
+        },
+        "RMI": {
+          "merged_prs": 2,
+          "median_hours_to_merge": 1438.9,
+          "median_hours_to_first_review": 21.4,
+          "reviewed_prs": 2
         }
       },
       "attribution": {
         "total_credits": 254,
-        "unknown_credits": 3
+        "unknown_credits": 2
       }
     },
     "anemoi-transform": {
@@ -1098,8 +1099,8 @@
           "Bots": 25
         },
         "feat": {
-          "Bots": 5,
           "DWD": 3,
+          "Bots": 5,
           "ECMWF": 10
         },
         "fix": {
@@ -1241,23 +1242,11 @@
         }
       },
       "latency": {
-        "DWD": {
-          "merged_prs": 4,
-          "median_hours_to_merge": 164.1,
-          "median_hours_to_first_review": 60.5,
-          "reviewed_prs": 4
-        },
-        "DMI": {
-          "merged_prs": 2,
-          "median_hours_to_merge": 10.0,
-          "median_hours_to_first_review": 9.2,
-          "reviewed_prs": 2
-        },
-        "MeteoSwiss": {
-          "merged_prs": 1,
-          "median_hours_to_merge": 45.5,
-          "median_hours_to_first_review": 45.4,
-          "reviewed_prs": 1
+        "Bots": {
+          "merged_prs": 25,
+          "median_hours_to_merge": 20.9,
+          "median_hours_to_first_review": 20.4,
+          "reviewed_prs": 24
         },
         "ECMWF": {
           "merged_prs": 43,
@@ -1265,11 +1254,23 @@
           "median_hours_to_first_review": 2.4,
           "reviewed_prs": 42
         },
-        "Bots": {
-          "merged_prs": 25,
-          "median_hours_to_merge": 20.9,
-          "median_hours_to_first_review": 20.4,
-          "reviewed_prs": 24
+        "DWD": {
+          "merged_prs": 4,
+          "median_hours_to_merge": 164.1,
+          "median_hours_to_first_review": 60.5,
+          "reviewed_prs": 4
+        },
+        "MeteoSwiss": {
+          "merged_prs": 1,
+          "median_hours_to_merge": 45.5,
+          "median_hours_to_first_review": 45.4,
+          "reviewed_prs": 1
+        },
+        "DMI": {
+          "merged_prs": 2,
+          "median_hours_to_merge": 10.0,
+          "median_hours_to_first_review": 9.2,
+          "reviewed_prs": 2
         },
         "MeteoFrance": {
           "merged_prs": 1,
@@ -1379,11 +1380,11 @@
         }
       },
       "latency": {
-        "DWD": {
-          "merged_prs": 1,
-          "median_hours_to_merge": 484.5,
-          "median_hours_to_first_review": 484.5,
-          "reviewed_prs": 1
+        "Bots": {
+          "merged_prs": 19,
+          "median_hours_to_merge": 24.9,
+          "median_hours_to_first_review": 24.9,
+          "reviewed_prs": 19
         },
         "ECMWF": {
           "merged_prs": 23,
@@ -1391,11 +1392,11 @@
           "median_hours_to_first_review": 10.4,
           "reviewed_prs": 22
         },
-        "Bots": {
-          "merged_prs": 19,
-          "median_hours_to_merge": 24.9,
-          "median_hours_to_first_review": 24.9,
-          "reviewed_prs": 19
+        "DWD": {
+          "merged_prs": 1,
+          "median_hours_to_merge": 484.5,
+          "median_hours_to_first_review": 484.5,
+          "reviewed_prs": 1
         },
         "METNorway": {
           "merged_prs": 2,
@@ -1413,7 +1414,7 @@
   "aggregate": {
     "issues": {
       "ECMWF": 109,
-      "Unknown": 10,
+      "Unknown": 9,
       "NCAR": 1,
       "UKMO": 8,
       "Other": 2,
@@ -1424,7 +1425,7 @@
       "MeteoFrance": 5,
       "RMI": 19,
       "TUDelft": 1,
-      "LEGMC": 2,
+      "LEGMC": 3,
       "NOAA": 6,
       "UBC": 3,
       "GeoSphere": 1,
@@ -1446,8 +1447,8 @@
       "DMI": 13,
       "CodeAgents": 8,
       "RMI": 24,
-      "Turing": 6,
       "NOAA": 5,
+      "Turing": 6,
       "Predictia": 1,
       "GeoSphere": 1
     },
@@ -1481,8 +1482,8 @@
         "ECMWF": 10,
         "UKMO": 1,
         "MeteoFrance": 2,
-        "Bots": 2,
         "DWD": 2,
+        "Bots": 2,
         "Turing": 1,
         "CodeAgents": 3
       },
@@ -1495,10 +1496,10 @@
         "Bots": 48,
         "MeteoSwiss": 13,
         "RMI": 5,
-        "MeteoFrance": 4,
         "METNorway": 8,
-        "Turing": 3,
+        "MeteoFrance": 4,
         "NOAA": 2,
+        "Turing": 3,
         "DMI": 4,
         "Predictia": 1,
         "UKMO": 3,
@@ -1515,8 +1516,8 @@
       },
       "refactor": {
         "ECMWF": 26,
-        "Bots": 7,
         "DWD": 1,
+        "Bots": 7,
         "RMI": 4,
         "MeteoSwiss": 1
       },
@@ -1534,7 +1535,7 @@
       "RMI": 21,
       "METNorway": 21,
       "Predictia": 2,
-      "Unknown": 1,
+      "Earthmover": 1,
       "MeteoFrance": 7
     },
     "contributors": {
@@ -1547,8 +1548,8 @@
       "NVIDIA": 1,
       "MeteoSwiss": 4,
       "DMI": 3,
-      "RMI": 2,
       "CodeAgents": 2,
+      "RMI": 2,
       "NOAA": 1,
       "Turing": 3,
       "Predictia": 1,
@@ -1577,7 +1578,7 @@
       "RMI": 2,
       "METNorway": 4,
       "Predictia": 1,
-      "Unknown": 1,
+      "Earthmover": 1,
       "MeteoFrance": 3
     },
     "pr_size": {
@@ -1647,17 +1648,17 @@
         "changed_files": 525,
         "median_additions": 139.5
       },
-      "Turing": {
-        "additions": 32005,
-        "deletions": 21026,
-        "changed_files": 479,
-        "median_additions": 397.0
-      },
       "NOAA": {
         "additions": 810,
         "deletions": 189,
         "changed_files": 25,
         "median_additions": 8
+      },
+      "Turing": {
+        "additions": 32005,
+        "deletions": 21026,
+        "changed_files": 479,
+        "median_additions": 397.0
       },
       "Predictia": {
         "additions": 1412,
@@ -1731,7 +1732,7 @@
         "MeteoSwiss": 1,
         "METNorway": 1
       },
-      "Unknown": {
+      "Earthmover": {
         "ECMWF": 1
       },
       "MeteoFrance": {
@@ -1782,7 +1783,7 @@
       "Predictia": {
         "COMMENTED": 14
       },
-      "Unknown": {
+      "Earthmover": {
         "COMMENTED": 1
       },
       "MeteoFrance": {
@@ -1792,17 +1793,11 @@
       }
     },
     "latency": {
-      "DWD": {
-        "merged_prs": 10,
-        "median_hours_to_merge": 192.3,
-        "median_hours_to_first_review": 49.6,
-        "reviewed_prs": 10
-      },
-      "MeteoSwiss": {
-        "merged_prs": 21,
-        "median_hours_to_merge": 77.7,
-        "median_hours_to_first_review": 16.8,
-        "reviewed_prs": 21
+      "Bots": {
+        "merged_prs": 125,
+        "median_hours_to_merge": 23.7,
+        "median_hours_to_first_review": 23.5,
+        "reviewed_prs": 119
       },
       "ECMWF": {
         "merged_prs": 371,
@@ -1810,17 +1805,11 @@
         "median_hours_to_first_review": 12.0,
         "reviewed_prs": 353
       },
-      "GeoSphere": {
-        "merged_prs": 1,
-        "median_hours_to_merge": 674.2,
-        "median_hours_to_first_review": 81.0,
-        "reviewed_prs": 1
-      },
-      "MeteoFrance": {
-        "merged_prs": 9,
-        "median_hours_to_merge": 59.7,
-        "median_hours_to_first_review": 13.6,
-        "reviewed_prs": 9
+      "Turing": {
+        "merged_prs": 3,
+        "median_hours_to_merge": 24.9,
+        "median_hours_to_first_review": 16.7,
+        "reviewed_prs": 3
       },
       "METNorway": {
         "merged_prs": 12,
@@ -1828,11 +1817,15 @@
         "median_hours_to_first_review": 17.4,
         "reviewed_prs": 12
       },
-      "NOAA": {
-        "merged_prs": 5,
-        "median_hours_to_merge": 89.6,
-        "median_hours_to_first_review": 16.2,
-        "reviewed_prs": 5
+      "GeoSphere": {
+        "merged_prs": 1,
+        "median_hours_to_merge": 674.2,
+        "median_hours_to_first_review": 81.0,
+        "reviewed_prs": 1
+      },
+      "NVIDIA": {
+        "merged_prs": 1,
+        "median_hours_to_merge": 148.3
       },
       "UKMO": {
         "merged_prs": 3,
@@ -1846,38 +1839,46 @@
         "median_hours_to_first_review": 13.7,
         "reviewed_prs": 10
       },
-      "CodeAgents": {
-        "merged_prs": 7,
-        "median_hours_to_merge": 140.2,
-        "median_hours_to_first_review": 1.7,
-        "reviewed_prs": 7
-      },
-      "Turing": {
-        "merged_prs": 3,
-        "median_hours_to_merge": 24.9,
-        "median_hours_to_first_review": 16.7,
-        "reviewed_prs": 3
-      },
       "RMI": {
         "merged_prs": 13,
         "median_hours_to_merge": 46.2,
         "median_hours_to_first_review": 21.5,
         "reviewed_prs": 12
       },
-      "Bots": {
-        "merged_prs": 125,
-        "median_hours_to_merge": 23.7,
-        "median_hours_to_first_review": 23.5,
-        "reviewed_prs": 119
+      "NOAA": {
+        "merged_prs": 5,
+        "median_hours_to_merge": 89.6,
+        "median_hours_to_first_review": 16.2,
+        "reviewed_prs": 5
       },
-      "NVIDIA": {
-        "merged_prs": 1,
-        "median_hours_to_merge": 148.3
+      "DWD": {
+        "merged_prs": 10,
+        "median_hours_to_merge": 192.3,
+        "median_hours_to_first_review": 49.6,
+        "reviewed_prs": 10
+      },
+      "MeteoSwiss": {
+        "merged_prs": 21,
+        "median_hours_to_merge": 77.7,
+        "median_hours_to_first_review": 16.8,
+        "reviewed_prs": 21
+      },
+      "CodeAgents": {
+        "merged_prs": 7,
+        "median_hours_to_merge": 140.2,
+        "median_hours_to_first_review": 1.7,
+        "reviewed_prs": 7
+      },
+      "MeteoFrance": {
+        "merged_prs": 9,
+        "median_hours_to_merge": 59.7,
+        "median_hours_to_first_review": 13.6,
+        "reviewed_prs": 9
       }
     },
     "attribution": {
       "total_credits": 1747,
-      "unknown_credits": 11
+      "unknown_credits": 9
     }
   },
   "project": {
